@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Forest & Emerald Palette -->
+    <color name="nh_green_dark">#064E3B</color>
+    <color name="nh_green_primary">#059669</color>
+    <color name="nh_green_light">#10B981</color>
+    <color name="nh_green_soft">#ECFDF5</color>
+
+    <!-- Backgrounds & Surfaces -->
+    <color name="nh_cream_soft">#F8FAF5</color>
+    <color name="nh_surface">#FFFFFF</color>
+    <color name="nh_divider">#E2E8F0</color>
+    <color name="nh_card_bg">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="nh_text_primary">#0F172A</color>
+    <color name="nh_text_secondary">#475569</color>
+    <color name="nh_text_muted">#94A3B8</color>
+
+    <color name="nh_chip_bg">#DCFCE7</color>
+    <color name="nh_on_primary">#FFFFFF</color>
+</resources>

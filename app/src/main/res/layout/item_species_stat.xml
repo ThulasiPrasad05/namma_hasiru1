@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardBackgroundColor="@color/nh_surface"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/nh_divider"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/text_species_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/nh_text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    tools:text="Neem" />
+
+                <TextView
+                    android:id="@+id/text_scientific_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/nh_text_muted"
+                    android:textSize="13sp"
+                    android:textStyle="italic"
+                    tools:text="Azadirachta indica" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/text_success_rate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_status_chip"
+                android:paddingStart="12dp"
+                android:paddingTop="6dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="6dp"
+                android:textColor="@color/nh_green_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="85% Success" />
+        </LinearLayout>
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            app:dividerColor="@color/nh_divider" />
+
+        <TextView
+            android:id="@+id/text_locality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="8dp"
+            android:textColor="@color/nh_text_secondary"
+            android:textSize="14sp"
+            app:drawableStartCompat="@drawable/ic_location_pin"
+            app:drawableTint="@color/nh_green_primary"
+            tools:text="Locality: Hesaraghatta" />
+
+        <TextView
+            android:id="@+id/text_care_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:drawablePadding="8dp"
+            android:textColor="@color/nh_text_secondary"
+            android:textSize="14sp"
+            app:drawableStartCompat="@drawable/ic_leaf_badge"
+            app:drawableTint="@color/nh_green_primary"
+            tools:text="Soil: Well-drained | Water: Low" />
+
+        <TextView
+            android:id="@+id/text_benefits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@color/nh_green_soft"
+            android:padding="12dp"
+            android:textColor="@color/nh_text_primary"
+            android:textSize="13sp"
+            tools:text="Benefits: Shade, medicinal value, drought tolerant" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
